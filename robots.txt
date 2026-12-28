@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://DOMINIO-PENDIENTE.org/sitemap.xml
